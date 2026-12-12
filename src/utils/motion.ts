@@ -111,3 +111,12 @@ export const clampedInterpolate = (
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+
+/**
+ * Deterministic beat-synced pulse (0..1) that peaks on every musical beat.
+ */
+export const beatPulse = (frame: number, fps = 30, bpm = 120): number => {
+  const framesPerBeat = (60 / bpm) * fps;
+  const phase = (frame % framesPerBeat) / framesPerBeat;
+  return Math.exp(-phase * 5.5);
+};

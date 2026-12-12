@@ -36,6 +36,7 @@ export interface AdBrief {
   language: string;
   durationSeconds: number;
   fps: number;
+  bpm?: number;
   aspectRatio: "16:9" | "9:16";
   visualStyle: string;
   showCaptions: boolean;

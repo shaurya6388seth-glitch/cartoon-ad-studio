@@ -13,8 +13,10 @@ import {
   SunnySipBottle,
 } from "../components/products/SunnySipBottle";
 import { CallToAction } from "../components/typography/Typography";
+import { AnimatedCallout, KineticHeadline } from "../components/vfx/KineticText";
+import { LiquidSplash, SparkleBurst } from "../components/vfx/ParticleEffects";
 import { FONT_FAMILY } from "../config/theme";
-import { crSplineClamped, smootherstep } from "../utils/motion";
+import { beatPulse, crSplineClamped, smootherstep } from "../utils/motion";
 
 interface SceneProps {
   brief: AdBrief;
@@ -26,27 +28,28 @@ export const HookScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
   const walkX = crSplineClamped(
     [
-      [0, -480],
-      [110, -80],
-      [scene.durationFrames, -60],
+      [0, -520],
+      [95, -60],
+      [scene.durationFrames, -40],
     ],
     frame
   );
-  const isWalking = frame < 110 ? 1 : 0;
+  const isWalking = frame < 95 ? 1.2 : 0;
 
   return (
     <SceneFrame
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="fade"
       showBrandBadge
       cameraXKeys={[
-        [0, -35],
-        [scene.durationFrames, 35],
+        [0, -45],
+        [scene.durationFrames, 45],
       ]}
       cameraZoomKeys={[
         [0, 1],
-        [scene.durationFrames, 1.08],
+        [scene.durationFrames, 1.1],
       ]}
     >
       <div style={{ transform: `translate(${walkX}px, 145px)` }}>
@@ -68,20 +71,22 @@ export const CharacterIntroScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const isVertical = height > width;
-  const glowScale = 0.8 + 0.25 * Math.sin(frame * 0.08);
+  const pulse = beatPulse(frame, brief.fps, brief.bpm ?? 120);
+  const glowScale = 0.85 + 0.25 * pulse;
 
   return (
     <SceneFrame
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="whip"
       cameraXKeys={[
-        [0, -20],
-        [scene.durationFrames, 40],
+        [0, -30],
+        [scene.durationFrames, 45],
       ]}
       cameraZoomKeys={[
         [0, 1.04],
-        [scene.durationFrames, 1.1],
+        [scene.durationFrames, 1.12],
       ]}
     >
       <div
@@ -103,16 +108,19 @@ export const CharacterIntroScene: React.FC<SceneProps> = ({ brief, scene }) => {
             inkColor={brief.palette.ink}
           />
         </CharacterIdle>
-        <div
-          style={{
-            width: 90,
-            height: 90,
-            borderRadius: 999,
-            background: `radial-gradient(circle, ${brief.palette.secondary}, ${brief.palette.primary})`,
-            boxShadow: `0 0 60px 24px ${brief.palette.secondary}AA`,
-            transform: `scale(${glowScale})`,
-          }}
-        />
+        <div style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <SparkleBurst startFrame={16} color={brief.palette.secondary} />
+          <div
+            style={{
+              width: 96,
+              height: 96,
+              borderRadius: 999,
+              background: `radial-gradient(circle, ${brief.palette.secondary}, ${brief.palette.primary})`,
+              boxShadow: `0 0 70px 28px ${brief.palette.secondary}BB`,
+              transform: `scale(${glowScale})`,
+            }}
+          />
+        </div>
       </div>
     </SceneFrame>
   );
@@ -123,8 +131,8 @@ export const CuriosityPanScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
   const charX = crSplineClamped(
     [
-      [0, -320],
-      [scene.durationFrames, 120],
+      [0, -340],
+      [scene.durationFrames, 140],
     ],
     frame
   );
@@ -134,20 +142,21 @@ export const CuriosityPanScene: React.FC<SceneProps> = ({ brief, scene }) => {
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="whip"
       cameraXKeys={[
-        [0, -90],
-        [scene.durationFrames, 110],
+        [0, -110],
+        [scene.durationFrames, 120],
       ]}
       cameraZoomKeys={[
         [0, 1.02],
-        [scene.durationFrames, 1.06],
+        [scene.durationFrames, 1.08],
       ]}
     >
       <div style={{ transform: `translate(${charX}px, 145px)` }}>
         <SunnyCharacter
           expression="happy"
           gesture="point"
-          walkSpeed={1.1}
+          walkSpeed={1.2}
           primaryColor={brief.palette.primary}
           accentColor={brief.palette.secondary}
           inkColor={brief.palette.ink}
@@ -157,48 +166,57 @@ export const CuriosityPanScene: React.FC<SceneProps> = ({ brief, scene }) => {
   );
 };
 
-/** Scene 4 (17-24s): Product reveal with spring entrance & multi-rate parallax. */
+/** Scene 4 (17-24s): Product reveal with spring entrance, splash, & sparkle burst. */
 export const ProductRevealScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
-  const halo = smootherstep(10, 45, frame);
+  const pulse = beatPulse(frame, brief.fps, brief.bpm ?? 120);
+  const halo = smootherstep(6, 40, frame) * (1 + 0.08 * pulse);
 
   return (
     <SceneFrame
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="zoom"
       cameraXKeys={[
-        [0, -30],
-        [scene.durationFrames, 30],
+        [0, -35],
+        [scene.durationFrames, 35],
       ]}
       cameraZoomKeys={[
         [0, 1],
-        [scene.durationFrames, 1.1],
+        [scene.durationFrames, 1.12],
       ]}
     >
       <div
         style={{
+          position: "relative",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          transform: "translateY(40px)",
+          transform: "translateY(35px)",
         }}
       >
         <div
           style={{
             position: "absolute",
-            width: 340,
-            height: 340,
+            width: 380,
+            height: 380,
             borderRadius: 999,
-            background: `radial-gradient(circle, ${brief.palette.secondary}99, transparent 70%)`,
+            background: `radial-gradient(circle, ${brief.palette.secondary}AA, transparent 70%)`,
             transform: `scale(${halo})`,
           }}
         />
-        <ProductReveal startFrame={8}>
+        <LiquidSplash
+          startFrame={10}
+          primaryColor={brief.palette.primary}
+          secondaryColor={brief.palette.secondary}
+        />
+        <SparkleBurst startFrame={14} radius={220} color="#FFFFFF" />
+        <ProductReveal startFrame={6}>
           <FloatingObject>
             <SunnySipBottle
               brandName={brief.brandName}
-              scale={1.15}
+              scale={1.18}
               primaryColor={brief.palette.primary}
               secondaryColor={brief.palette.secondary}
               accentColor={brief.palette.accent}
@@ -211,25 +229,26 @@ export const ProductRevealScene: React.FC<SceneProps> = ({ brief, scene }) => {
   );
 };
 
-/** Scene 5 (24-31s): Product close-up with 2.5D layered tilt & label sweep. */
+/** Scene 5 (24-31s): Product close-up with 2.5D layered tilt & animated callout. */
 export const ProductCloseupScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
-  const tilt = Math.sin((frame / 45) * Math.PI) * 6;
-  const spinOffset = Math.sin((frame / 60) * Math.PI) * 14;
-  const badgeOpacity = smootherstep(18, 36, frame);
+  const pulse = beatPulse(frame, brief.fps, brief.bpm ?? 120);
+  const tilt = Math.sin((frame / 42) * Math.PI) * 7;
+  const spinOffset = Math.sin((frame / 55) * Math.PI) * 16;
 
   return (
     <SceneFrame
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="whip"
       cameraXKeys={[
-        [0, 20],
-        [scene.durationFrames, -20],
+        [0, 25],
+        [scene.durationFrames, -25],
       ]}
       cameraZoomKeys={[
         [0, 1.04],
-        [scene.durationFrames, 1.15],
+        [scene.durationFrames, 1.16],
       ]}
     >
       <div
@@ -238,12 +257,12 @@ export const ProductCloseupScene: React.FC<SceneProps> = ({ brief, scene }) => {
           flexDirection: "column",
           alignItems: "center",
           gap: 18,
-          transform: "translateY(25px)",
+          transform: `translateY(20px) scale(${1 + 0.025 * pulse})`,
         }}
       >
         <SunnySipBottle
           brandName={brief.brandName}
-          scale={1.35}
+          scale={1.36}
           tiltDeg={tilt}
           spinOffset={spinOffset}
           primaryColor={brief.palette.primary}
@@ -252,21 +271,12 @@ export const ProductCloseupScene: React.FC<SceneProps> = ({ brief, scene }) => {
           inkColor={brief.palette.ink}
         />
         {scene.callout ? (
-          <div
-            style={{
-              opacity: badgeOpacity,
-              fontFamily: FONT_FAMILY,
-              fontWeight: 900,
-              fontSize: 30,
-              color: brief.palette.ink,
-              backgroundColor: "#FFFBEB",
-              padding: "10px 26px",
-              borderRadius: 999,
-              border: `3px solid ${brief.palette.primary}`,
-            }}
-          >
-            {scene.callout}
-          </div>
+          <AnimatedCallout
+            text={scene.callout}
+            startFrame={16}
+            primaryColor={brief.palette.primary}
+            inkColor={brief.palette.ink}
+          />
         ) : null}
       </div>
     </SceneFrame>
@@ -283,9 +293,10 @@ export const InteractionScene: React.FC<SceneProps> = ({ brief, scene }) => {
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="whip"
       cameraXKeys={[
-        [0, -25],
-        [scene.durationFrames, 25],
+        [0, -30],
+        [scene.durationFrames, 30],
       ]}
     >
       <div
@@ -297,7 +308,7 @@ export const InteractionScene: React.FC<SceneProps> = ({ brief, scene }) => {
           transform: "translateY(75px)",
         }}
       >
-        <CharacterGesture startFrame={12}>
+        <CharacterGesture startFrame={10}>
           <SunnyCharacter
             expression="amazed"
             gesture="wave"
@@ -306,10 +317,10 @@ export const InteractionScene: React.FC<SceneProps> = ({ brief, scene }) => {
             inkColor={brief.palette.ink}
           />
         </CharacterGesture>
-        <FloatingObject amplitude={6}>
+        <FloatingObject amplitude={7}>
           <SunnySipBottle
             brandName={brief.brandName}
-            scale={0.95}
+            scale={0.98}
             primaryColor={brief.palette.primary}
             secondaryColor={brief.palette.secondary}
             accentColor={brief.palette.accent}
@@ -321,7 +332,7 @@ export const InteractionScene: React.FC<SceneProps> = ({ brief, scene }) => {
   );
 };
 
-/** Scene 7 (38-45s): Visual feature moment with neutral editable copy & callouts. */
+/** Scene 7 (38-45s): Visual feature moment with kinetic headline & callout pills. */
 export const FeatureMomentScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
@@ -332,9 +343,10 @@ export const FeatureMomentScene: React.FC<SceneProps> = ({ brief, scene }) => {
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="zoom"
       cameraXKeys={[
-        [0, 30],
-        [scene.durationFrames, -30],
+        [0, 35],
+        [scene.durationFrames, -35],
       ]}
     >
       <div
@@ -347,44 +359,47 @@ export const FeatureMomentScene: React.FC<SceneProps> = ({ brief, scene }) => {
           transform: "translateY(25px)",
         }}
       >
-        <FloatingObject amplitude={7}>
+        <FloatingObject amplitude={8}>
           <SunnySipBottle
             brandName={brief.brandName}
-            scale={1.08}
+            scale={1.12}
             primaryColor={brief.palette.primary}
             secondaryColor={brief.palette.secondary}
             accentColor={brief.palette.accent}
             inkColor={brief.palette.ink}
           />
         </FloatingObject>
-        <div style={{ display: "flex", flexDirection: "column", gap: 16, maxWidth: 640 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 16, maxWidth: 680 }}>
           <div
             style={{
-              fontFamily: FONT_FAMILY,
-              fontSize: isVertical ? 48 : 54,
-              fontWeight: 900,
-              color: brief.palette.ink,
-              backgroundColor: "rgba(255,255,255,0.92)",
-              padding: "18px 28px",
+              backgroundColor: "rgba(255,255,255,0.94)",
+              padding: "20px 30px",
               borderRadius: 24,
               border: `4px solid ${brief.palette.primary}`,
             }}
           >
-            {scene.callout || brief.mainMessage}
+            <KineticHeadline
+              text={scene.callout || brief.mainMessage}
+              startFrame={6}
+              fontSize={isVertical ? 46 : 52}
+              color={brief.palette.ink}
+              accentColor={brief.palette.primary}
+              align="left"
+            />
           </div>
           {brief.verifiedFeatures.map((feat, i) => {
-            const o = smootherstep(15 + i * 16, 35 + i * 16, frame);
+            const o = smootherstep(18 + i * 16, 36 + i * 16, frame);
             return (
               <div
                 key={feat}
                 style={{
                   opacity: o,
-                  transform: `translateX(${(1 - o) * 30}px)`,
+                  transform: `translateX(${(1 - o) * 36}px)`,
                   fontFamily: FONT_FAMILY,
                   fontSize: isVertical ? 26 : 24,
                   fontWeight: 800,
                   color: "#FFFFFF",
-                  backgroundColor: `${brief.palette.ink}DD`,
+                  backgroundColor: `${brief.palette.ink}E0`,
                   padding: "12px 22px",
                   borderRadius: 16,
                 }}
@@ -409,12 +424,13 @@ export const BrandMomentScene: React.FC<SceneProps> = ({ brief, scene }) => {
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="whip"
       cameraXKeys={[
-        [0, -20],
-        [scene.durationFrames, 20],
+        [0, -25],
+        [scene.durationFrames, 25],
       ]}
       cameraZoomKeys={[
-        [0, 1.08],
+        [0, 1.09],
         [scene.durationFrames, 1.0],
       ]}
     >
@@ -439,7 +455,7 @@ export const BrandMomentScene: React.FC<SceneProps> = ({ brief, scene }) => {
         <FloatingObject amplitude={6}>
           <SunnySipBottle
             brandName={brief.brandName}
-            scale={1.0}
+            scale={1.02}
             tiltDeg={-4}
             primaryColor={brief.palette.primary}
             secondaryColor={brief.palette.secondary}
@@ -452,40 +468,44 @@ export const BrandMomentScene: React.FC<SceneProps> = ({ brief, scene }) => {
   );
 };
 
-/** Scene 9 (51-56s): Brand lockup with SunnySip name and slogan. */
+/** Scene 9 (51-56s): Brand lockup with SunnySip name, slogan, and sparkle burst. */
 export const BrandLockupScene: React.FC<SceneProps> = ({ brief, scene }) => {
   const frame = useCurrentFrame();
   const { width, height } = useVideoConfig();
   const isVertical = height > width;
-  const enter = smootherstep(0, 22, frame);
+  const enter = smootherstep(0, 20, frame);
+  const pulse = beatPulse(frame, brief.fps, brief.bpm ?? 120);
 
   return (
     <SceneFrame
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="zoom"
       cameraXKeys={[
         [0, -10],
         [scene.durationFrames, 10],
       ]}
       cameraZoomKeys={[
         [0, 1.0],
-        [scene.durationFrames, 1.03],
+        [scene.durationFrames, 1.04],
       ]}
     >
       <div
         style={{
+          position: "relative",
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
           gap: 18,
           opacity: enter,
-          transform: `scale(${0.92 + 0.08 * enter})`,
+          transform: `scale(${0.92 + 0.08 * enter + 0.015 * pulse})`,
         }}
       >
+        <SparkleBurst startFrame={8} radius={240} color={brief.palette.secondary} />
         <SunnySipBottle
           brandName={brief.brandName}
-          scale={0.9}
+          scale={0.92}
           primaryColor={brief.palette.primary}
           secondaryColor={brief.palette.secondary}
           accentColor={brief.palette.accent}
@@ -497,7 +517,7 @@ export const BrandLockupScene: React.FC<SceneProps> = ({ brief, scene }) => {
             fontSize: isVertical ? 76 : 88,
             fontWeight: 900,
             color: brief.palette.ink,
-            backgroundColor: "rgba(255,255,255,0.9)",
+            backgroundColor: "rgba(255,255,255,0.92)",
             padding: "10px 44px",
             borderRadius: 28,
             border: `4px solid ${brief.palette.secondary}`,
@@ -505,16 +525,13 @@ export const BrandLockupScene: React.FC<SceneProps> = ({ brief, scene }) => {
         >
           {brief.brandName}
         </div>
-        <div
-          style={{
-            fontFamily: FONT_FAMILY,
-            fontSize: isVertical ? 32 : 36,
-            fontWeight: 800,
-            color: brief.palette.ink,
-          }}
-        >
-          {brief.mainMessage}
-        </div>
+        <KineticHeadline
+          text={brief.mainMessage}
+          startFrame={14}
+          fontSize={isVertical ? 32 : 36}
+          color={brief.palette.ink}
+          accentColor={brief.palette.primary}
+        />
       </div>
     </SceneFrame>
   );
@@ -527,13 +544,14 @@ export const EndCardScene: React.FC<SceneProps> = ({ brief, scene }) => {
       brief={brief}
       durationInFrames={scene.durationFrames}
       caption={scene.caption}
+      transition="zoom"
       cameraXKeys={[
         [0, 0],
         [scene.durationFrames, 0],
       ]}
       cameraZoomKeys={[
         [0, 1],
-        [scene.durationFrames, 1.02],
+        [scene.durationFrames, 1.03],
       ]}
     >
       <div
@@ -542,11 +560,11 @@ export const EndCardScene: React.FC<SceneProps> = ({ brief, scene }) => {
           flexDirection: "column",
           alignItems: "center",
           gap: 24,
-          backgroundColor: "rgba(255, 251, 235, 0.92)",
+          backgroundColor: "rgba(255, 251, 235, 0.94)",
           padding: "44px 64px",
           borderRadius: 40,
           border: `5px solid ${brief.palette.primary}`,
-          boxShadow: "0 24px 60px rgba(15, 23, 42, 0.18)",
+          boxShadow: "0 24px 60px rgba(15, 23, 42, 0.22)",
         }}
       >
         <CallToAction

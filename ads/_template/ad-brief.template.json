@@ -13,6 +13,7 @@
   "language": "en",
   "durationSeconds": 60,
   "fps": 30,
+  "bpm": 120,
   "aspectRatio": "16:9",
   "visualStyle": "2.5D layered vector cartoon with parallax depth",
   "showCaptions": true,
@@ -35,8 +36,8 @@
     "file": null
   },
   "music": {
-    "enabled": false,
-    "file": null
+    "enabled": true,
+    "file": "audio/soundtrack.wav"
   },
   "scenes": [
     { "id": "hook", "title": "Hook", "startFrame": 0, "durationFrames": 150, "caption": "Scene 1 caption", "callout": null },
