@@ -1,0 +1,55 @@
+{
+  "brandName": "Pagefort",
+  "sampleNotice": "Built by Entropy Studios",
+  "productName": "Pagefort: Private PDF Studio",
+  "productDescription": "27 professional PDF tools including OCR, signing, redaction and compression. Free forever, no sign-up, 0 bytes uploaded, works offline.",
+  "verifiedFeatures": [
+    "27 professional PDF & image tools",
+    "0 bytes uploaded — works offline",
+    "KYC Safe-Share: auto-redact Aadhaar & PAN",
+    "English + Hindi OCR, Sign & AES-256 Protect"
+  ],
+  "targetAudience": "Anyone handling sensitive PDFs, KYC documents, forms, and scans",
+  "mainMessage": "Every PDF tool. None of the uploads.",
+  "callToAction": "pagefort.entropystudios.in",
+  "language": "en",
+  "durationSeconds": 60,
+  "fps": 30,
+  "bpm": 120,
+  "aspectRatio": "16:9",
+  "visualStyle": "Clean editorial 2.5D motion graphics matching Pagefort & Entropy Studios",
+  "showCaptions": true,
+  "palette": {
+    "skyTop": "#F9F8F4",
+    "skyBottom": "#EFECE3",
+    "sun": "#2546F0",
+    "farHill": "#E5E7EB",
+    "midHill": "#DBEAFE",
+    "nearGround": "#F3F4F6",
+    "primary": "#2546F0",
+    "secondary": "#16A34A",
+    "accent": "#DC2626",
+    "ink": "#111827",
+    "surface": "#FFFFFF",
+    "textLight": "#FFFFFF"
+  },
+  "voiceover": {
+    "enabled": false,
+    "file": null
+  },
+  "music": {
+    "enabled": true,
+    "file": "audio/pagefort-soundtrack.wav"
+  },
+  "scenes": [
+    { "id": "hook", "title": "The Problem", "startFrame": 0, "durationFrames": 150, "caption": "Still uploading private PDFs to random websites?", "callout": null },
+    { "id": "product-reveal", "title": "Meet Pagefort", "startFrame": 150, "durationFrames": 180, "caption": "Meet Pagefort — your Private PDF Studio.", "callout": "Every PDF tool. None of the uploads." },
+    { "id": "offline-privacy", "title": "Zero Uploads", "startFrame": 330, "durationFrames": 210, "caption": "0 bytes uploaded. Runs 100% inside your browser, even offline.", "callout": "0 bytes uploaded" },
+    { "id": "kyc-safeshare", "title": "KYC Safe-Share", "startFrame": 540, "durationFrames": 270, "caption": "KYC Safe-Share auto-detects Aadhaar & PAN and blacks them out for real.", "callout": "REDACTED" },
+    { "id": "tools-grid", "title": "27 Pro Tools", "startFrame": 810, "durationFrames": 240, "caption": "27 tools across Organize, Convert, Edit, Optimize, Security & Image.", "callout": "27 Professional Tools" },
+    { "id": "ocr-sign", "title": "OCR & Sign", "startFrame": 1050, "durationFrames": 210, "caption": "Sign & Stamp, plus English + Hindi OCR — completely offline.", "callout": "English + Hindi OCR" },
+    { "id": "workflow", "title": "Workflow Builder", "startFrame": 1260, "durationFrames": 210, "caption": "Chain Compress, Watermark, Redact & AES-256 Protect in one click.", "callout": "Workflow Builder" },
+    { "id": "brand-lockup", "title": "Entropy Studios", "startFrame": 1470, "durationFrames": 180, "caption": "Free forever. No sign-up. Built by Entropy Studios.", "callout": "Free Forever" },
+    { "id": "end-card", "title": "Call to Action", "startFrame": 1650, "durationFrames": 150, "caption": "", "callout": "pagefort.entropystudios.in" }
+  ]
+}
