@@ -1,0 +1,124 @@
+{
+  "brandName": "SunnySip",
+  "sampleNotice": "Fictional Sample Brand — Demo Advertisement",
+  "productName": "SunnySip",
+  "productDescription": "A colorful, fictional fruit drink crafted for an uplifting 2.5D cartoon ad demo.",
+  "verifiedFeatures": [
+    "Bright citrus-inspired bottle design",
+    "Playful layered illustration style",
+    "Refreshing everyday moment"
+  ],
+  "targetAudience": "General consumers looking for a cheerful, colorful everyday refreshment",
+  "mainMessage": "A little color in your day.",
+  "callToAction": "Discover SunnySip",
+  "language": "en",
+  "durationSeconds": 60,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "visualStyle": "2.5D layered vector cartoon with parallax depth and smooth camera motion",
+  "showCaptions": true,
+  "palette": {
+    "skyTop": "#38BDF8",
+    "skyBottom": "#FEF08A",
+    "sun": "#FDE047",
+    "farHill": "#93C5FD",
+    "midHill": "#34D399",
+    "nearGround": "#10B981",
+    "primary": "#F97316",
+    "secondary": "#FACC15",
+    "accent": "#EC4899",
+    "ink": "#1E293B",
+    "surface": "#FFFBEB",
+    "textLight": "#FFFFFF"
+  },
+  "voiceover": {
+    "enabled": false,
+    "file": null
+  },
+  "music": {
+    "enabled": false,
+    "file": null
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Hook",
+      "startFrame": 0,
+      "durationFrames": 150,
+      "caption": "Every afternoon could use a little spark.",
+      "callout": null
+    },
+    {
+      "id": "character-intro",
+      "title": "Establish Character",
+      "startFrame": 150,
+      "durationFrames": 180,
+      "caption": "Meet Pip — searching for something bright.",
+      "callout": null
+    },
+    {
+      "id": "curiosity-pan",
+      "title": "Build Curiosity",
+      "startFrame": 330,
+      "durationFrames": 180,
+      "caption": "Past the sunny hills, something colorful awaits.",
+      "callout": null
+    },
+    {
+      "id": "product-reveal",
+      "title": "Product Reveal",
+      "startFrame": 510,
+      "durationFrames": 210,
+      "caption": "Say hello to SunnySip.",
+      "callout": "SunnySip"
+    },
+    {
+      "id": "product-closeup",
+      "title": "Product Close-Up",
+      "startFrame": 720,
+      "durationFrames": 210,
+      "caption": "Crisp design. Bold, sunny character.",
+      "callout": "Vibrant Design"
+    },
+    {
+      "id": "character-interaction",
+      "title": "Character Interaction",
+      "startFrame": 930,
+      "durationFrames": 210,
+      "caption": "One glance, and the whole mood shifts.",
+      "callout": null
+    },
+    {
+      "id": "visual-feature",
+      "title": "Visual Feature Moment",
+      "startFrame": 1140,
+      "durationFrames": 210,
+      "caption": "A little color in your day.",
+      "callout": "A little color in your day."
+    },
+    {
+      "id": "brand-moment",
+      "title": "Brand Moment",
+      "startFrame": 1350,
+      "durationFrames": 180,
+      "caption": "Made for bright pauses and sunny breaks.",
+      "callout": null
+    },
+    {
+      "id": "brand-lockup",
+      "title": "Brand Lockup",
+      "startFrame": 1530,
+      "durationFrames": 150,
+      "caption": "SunnySip — A little color in your day.",
+      "callout": "SunnySip"
+    },
+    {
+      "id": "end-card",
+      "title": "Call to Action",
+      "startFrame": 1680,
+      "durationFrames": 120,
+      "caption": "",
+      "callout": "Discover SunnySip"
+    }
+  ]
+}

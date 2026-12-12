@@ -1,54 +1,32 @@
-# Remotion video
+# Cartoon Ad Studio
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+A reusable, local-first **2.5D cartoon advertisement studio** built with **Remotion + React + TypeScript + SVG + FFmpeg**, enhanced with post-production finishing and QC tools adapted from [`keep-warm`](https://github.com/awesomeguy2323/keep-warm).
 
-Welcome to your Remotion project!
+## Features
 
-## Commands
+- **5-Plane 2.5D Parallax Engine:** Far sky, back hills, midground scenery/character/product, foreground foliage, and safe-area overlay.
+- **Deterministic Frame-Driven Motion:** Non-overshooting Catmull-Rom splines (`crSplineClamped`) and damped spring follow-through (`springFollow`) ported from `keep-warm/src/anim.py`.
+- **Configurable JSON Ad Briefs:** Edit brand name, colors, copy, CTA, captions, and scene durations in `ads/sunnysip-demo/ad-brief.json`.
+- **Responsive Landscape (16:9) & Vertical (9:16):**
+  - `CartoonAd-Landscape` (`1920 × 1080`, 30 fps, 1,800 frames / 60s)
+  - `CartoonAd-Vertical` (`1080 × 1920`, 30 fps, 1,800 frames / 60s)
+- **Finishing & QC Scripts (`scripts/`):**
+  - `scripts/finish.py`: Optical-flow temporal anti-flicker, multi-scale bloom, subtle film grain, and `bt709` H.264 export (useful for both Remotion renders and AI-generated 2D/3D clips).
+  - `scripts/qc.py`: Automated scan for duplicate frames, clipped highlights, hot pixels, and brightness pops.
 
-**Install Dependencies**
+## Quick Commands
 
-```console
-npm i --loglevel=error
+```bash
+npm run dev              # Open Remotion Studio
+npm run typecheck        # TypeScript check
+npm run lint             # ESLint check
+npm run render:preview   # 960x540 preview MP4 (concurrency=1)
+npm run render           # 1920x1080 final landscape MP4
+npm run render:vertical  # 1080x1920 final vertical MP4
+npm run check:media      # Inspect output/final/sunnysip-landscape.mp4 with ffprobe
+npm run new-ad -- brand  # Create a new ad brief from template
 ```
 
-**Start Preview**
+## Licensing Note
 
-```console
-npm run dev
-```
-
-**Render video**
-
-```console
-npx remotion render
-```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Remotion uses its own license (Free License available for eligible individuals and teams up to 3). See `https://www.remotion.dev/docs/license/pricing`.

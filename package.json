@@ -26,7 +26,13 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "render:preview": "remotion render src/index.ts CartoonAd-Landscape output/previews/sunnysip-preview.mp4 --scale=0.5 --concurrency=1 --crf=26",
+    "render": "remotion render src/index.ts CartoonAd-Landscape output/final/sunnysip-landscape.mp4 --concurrency=1 --crf=18",
+    "render:vertical": "remotion render src/index.ts CartoonAd-Vertical output/final/sunnysip-vertical.mp4 --concurrency=1 --crf=18",
+    "check:media": "bash scripts/check-media.sh",
+    "new-ad": "node scripts/new-ad.mjs"
   },
   "allowScripts": {
     "esbuild": false

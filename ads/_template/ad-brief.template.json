@@ -1,0 +1,53 @@
+{
+  "brandName": "YourBrand",
+  "sampleNotice": "Draft Advertisement",
+  "productName": "YourProduct",
+  "productDescription": "Short, neutral description of your product.",
+  "verifiedFeatures": [
+    "Verified feature 1",
+    "Verified feature 2"
+  ],
+  "targetAudience": "Describe your target audience",
+  "mainMessage": "Your main headline message.",
+  "callToAction": "Discover YourProduct",
+  "language": "en",
+  "durationSeconds": 60,
+  "fps": 30,
+  "aspectRatio": "16:9",
+  "visualStyle": "2.5D layered vector cartoon with parallax depth",
+  "showCaptions": true,
+  "palette": {
+    "skyTop": "#38BDF8",
+    "skyBottom": "#FEF08A",
+    "sun": "#FDE047",
+    "farHill": "#93C5FD",
+    "midHill": "#34D399",
+    "nearGround": "#10B981",
+    "primary": "#F97316",
+    "secondary": "#FACC15",
+    "accent": "#EC4899",
+    "ink": "#1E293B",
+    "surface": "#FFFBEB",
+    "textLight": "#FFFFFF"
+  },
+  "voiceover": {
+    "enabled": false,
+    "file": null
+  },
+  "music": {
+    "enabled": false,
+    "file": null
+  },
+  "scenes": [
+    { "id": "hook", "title": "Hook", "startFrame": 0, "durationFrames": 150, "caption": "Scene 1 caption", "callout": null },
+    { "id": "character-intro", "title": "Establish Character", "startFrame": 150, "durationFrames": 180, "caption": "Scene 2 caption", "callout": null },
+    { "id": "curiosity-pan", "title": "Build Curiosity", "startFrame": 330, "durationFrames": 180, "caption": "Scene 3 caption", "callout": null },
+    { "id": "product-reveal", "title": "Product Reveal", "startFrame": 510, "durationFrames": 210, "caption": "Scene 4 caption", "callout": "YourProduct" },
+    { "id": "product-closeup", "title": "Product Close-Up", "startFrame": 720, "durationFrames": 210, "caption": "Scene 5 caption", "callout": "Key Detail" },
+    { "id": "character-interaction", "title": "Character Interaction", "startFrame": 930, "durationFrames": 210, "caption": "Scene 6 caption", "callout": null },
+    { "id": "visual-feature", "title": "Visual Feature Moment", "startFrame": 1140, "durationFrames": 210, "caption": "Scene 7 caption", "callout": "Your main headline message." },
+    { "id": "brand-moment", "title": "Brand Moment", "startFrame": 1350, "durationFrames": 180, "caption": "Scene 8 caption", "callout": null },
+    { "id": "brand-lockup", "title": "Brand Lockup", "startFrame": 1530, "durationFrames": 150, "caption": "Scene 9 caption", "callout": "YourBrand" },
+    { "id": "end-card", "title": "Call to Action", "startFrame": 1680, "durationFrames": 120, "caption": "", "callout": "Discover YourProduct" }
+  ]
+}
