@@ -1,6 +1,14 @@
-# Cartoon Ad Studio
+# Ad Studio
 
-A reusable, local-first **2.5D cartoon advertisement studio** built with **Remotion + React + TypeScript + SVG + FFmpeg**, enhanced with post-production finishing and QC tools adapted from [`keep-warm`](https://github.com/awesomeguy2323/keep-warm).
+A reusable, local-first **Universal Advertisement Studio** built with **Remotion + React + TypeScript + SVG + FFmpeg + Python Audio/TTS**, enhanced with post-production finishing and QC tools adapted from [`keep-warm`](https://github.com/awesomeguy2323/keep-warm).
+
+Supports multiple ad formats via `adType` in `ad-brief.json`:
+- `cartoon-2.5d` (5-plane parallax SVG scenes, e.g. SunnySip)
+- `product-promo` (high-energy product hero & callouts)
+- `story-narrative` (two-person character story + narrator VO, e.g. Pagefort)
+- `saas-explainer` (UI walkthroughs & feature cards)
+- `kinetic-short` (punchy 9:16 social / vertical hooks)
+- `ai-video` (Gemini Neon multi-clip storyboard + `finish.py` deflicker)
 
 ## Features
 
@@ -13,6 +21,13 @@ A reusable, local-first **2.5D cartoon advertisement studio** built with **Remot
 - **Finishing & QC Scripts (`scripts/`):**
   - `scripts/finish.py`: Optical-flow temporal anti-flicker, multi-scale bloom, subtle film grain, and `bt709` H.264 export (useful for both Remotion renders and AI-generated 2D/3D clips).
   - `scripts/qc.py`: Automated scan for duplicate frames, clipped highlights, hot pixels, and brightness pops.
+
+## Documentation & Organization
+
+- [`docs/PROJECT_STRUCTURE.md`](docs/PROJECT_STRUCTURE.md) — Role map for every folder (`ads/`, `src/`, `public/audio/`, `scripts/`, `output/`, `.venv/`).
+- [`docs/AUDIO_TOOLKIT.md`](docs/AUDIO_TOOLKIT.md) — Open-source audio & TTS library roles (`pydub`, `pedalboard`, `piper-tts`, `kokoro`, `numpy`/`scipy`, `@remotion/media-utils`) differentiated by ad type.
+- [`docs/PIPELINE.md`](docs/PIPELINE.md) — End-to-end production workflow.
+- [`docs/ENVIRONMENT.md`](docs/ENVIRONMENT.md) — Hardware-aware render defaults.
 
 ## Quick Commands
 

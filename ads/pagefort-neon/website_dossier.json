@@ -1,0 +1,39 @@
+{
+  "url": "https://pagefort.entropystudios.in",
+  "slug": "pagefort-neon",
+  "title": "Pagefort: Private PDF Studio",
+  "metaDescription": "26 free PDF and image tools that run entirely in your browser. No uploads, no sign-up, works offline. Built by Entropy Studios.",
+  "headline": "Every PDF tool.\nNone of the uploads.",
+  "headings": [
+    "Every PDF tool.\nNone of the uploads.",
+    "KYC Safe-Share",
+    "Organize",
+    "Convert",
+    "Edit",
+    "Optimize",
+    "Security",
+    "Image"
+  ],
+  "ctaButtons": [
+    "Skip to content",
+    "Pagefort",
+    "Tools",
+    "Privacy",
+    "Offline",
+    "Works offline",
+    "Install app",
+    "ONLY ON PAGEFORT\nKYC Safe-Share\n\nSharing an Aadhaar or PAN? Auto-detect the sensitive digits, black them out for real, and stamp a \"for this purpose only\" watermark, all offline.\n\nTry it",
+    "All",
+    "Organize",
+    "Convert"
+  ],
+  "colors": {
+    "background": "rgb(246, 245, 241)",
+    "text": "rgb(16, 20, 35)",
+    "accent": "rgb(36, 71, 245)"
+  },
+  "heroScreenshot": "public/screenshots/pagefort-neon/hero.png",
+  "fullPageScreenshot": "public/screenshots/pagefort-neon/fullpage.png",
+  "brandIcon": "public/screenshots/pagefort-neon/brand_icon.svg",
+  "pageContent": "Skip to content\nPagefort\nTools\nPrivacy\nOffline\nWorks offline\n\nPRIVATE PDF STUDIO\n\nEvery PDF tool.\nNone of the uploads.\n\n27 professional tools, including OCR, signing, redaction and compression. All free, no sign-up, and they keep working offline.\n\n/\nFree forever\nNo uploads\nWorks offline\nEnglish + Hindi OCR\n\nTip: drop a file anywhere on this page to see what you can do with it.\n\nREDACTED\n0 bytes uploaded\nAadhaar hidden \u2713\nONLY ON PAGEFORT\nKYC Safe-Share\n\nSharing an Aadhaar or PAN? Auto-detect the sensitive digits, black them out for real, and stamp a \"for this purpose only\" watermark, all offline.\n\nTry it\nAll\nOrganize\nConvert\nEdit\nOptimize\nSecurity\nImage\nOrganize\nMerge, split, rearrange\nOrganize Pages\nDrag to reorder, rotate, delete or duplicate pages. Mix pages from several PDFs.\nN-up & Booklet\nPut 2, 4, 6, 9 or 16 pages on one sheet, or reorder a PDF for fold-in-half booklet printing.\nCompare PDFs\nFind what changed between two versions of a PDF: changed words and changed pixels, page by page.\nMerge PDF\nCombine several PDFs into one. Reorder files with the arrows.\nSplit & Extract\nExtract pages, split by ranges, or cut every N pages into separate files.\nConvert\nMove between formats\nScan to PDF\nPhotograph paper with your phone camera or pick photos. Pagefort finds the page, straightens it, cleans the shadows and makes a PDF, optionally searchable.\nImages \u2192 PDF\nTurn JPG, PNG or WebP images into one PDF.\nPDF \u2192 Images\nExport every page as a PNG, JPG or WebP image.\nPDF \u2192 Text\nExtract all text from a PDF. For scanned files, use OCR.\nOCR \u2014 Searchable PDF\nRecognize text in scans and photos. Get a searchable PDF or plain text. English and Hindi, fully offline.\nEdit\nSign, stamp, number\nFill & Flatten Forms\nFill in PDF form fields, then optionally flatten them so the answers can no longer be edited.\nSign & Stamp\nDraw or type a signature, add text or date stamps, and place them on any page.\nAnnotate & Highlight\nHighlight, underline, strike through, draw, box and write notes on any page. Marks are part of the page in every reader.\nWatermark\nStamp text across every page. Works in any script, including Hindi.\nPage Numbers\nAdd page numbers to every page.\nCrop & Rotate\nTrim margins and rotate every page.\nOptimize\nMake files smaller\nWorkflow Builder\nChain steps once (compress, watermark, number pages, strip metadata, OCR, protect), then run them on any number of PDFs.\nCompress PDF\nShrink a PDF, or fit it under a size limit such as 200 KB. Strong modes rasterize pages for the smallest result.\nSecurity\nLock, redact, clean\nRedact (Blackout)\nDraw boxes over anything you want hidden. This is true redaction: the hidden text is removed from the file.\nProtect PDF\nLock a PDF with a password using AES-256 encryption (opens in current readers).\nUnlock PDF\nRemove a password you know. Pages are re-rendered as images, so text is not selectable (run OCR to restore it).\nMetadata & Privacy\nView or edit author, title and keywords, or wipe them before sharing. Hidden XMP metadata is always removed too.\nPrivacy Audit\nSee what a PDF is hiding: author and software, comments, attachments, scripts, filled forms. Then remove it in one click.\nKYC Safe-Share\nDetects Aadhaar, PAN and phone numbers, blacks them out, then stamps a purpose watermark. Works on photos and PDFs.\nImage\nResize, convert, compress\nResize Image\nResize by pixels, percent, or a target file size (e.g. under 50 KB). Ideal for form uploads.\nChange Extension\nConvert between PNG, JPG and WebP. Batch as many as you like.\nCompress Image\nShrink photos with no visible loss.\nPagefort\n\nBuilt by Entropy Studios, an independent collective of developers, designers and researchers.\n\nFree, with no limits, accounts or tracking. Your files are processed in your browser and never uploaded.\n\nOrganize Pages\nN-up & Booklet\nCompare PDFs\nFill & Flatten Forms\nWorkflow Builder\nSign & Stamp\nAnnotate & Highlight\nRedact (Blackout)\nMerge PDF\nSplit & Extract\nScan to PDF\nImages \u2192 PDF\nPDF \u2192 Images\nPDF \u2192 Text\nCompress PDF\nWatermark\nPage Numbers\nCrop & Rotate\nProtect PDF\nUnlock PDF\nMetadata & Privacy\nResize Image\nChange Extension\nCompress Image\nOCR \u2014 Searchable PDF\nPrivacy Audit\nKYC Safe-Share\nDrop to get started"
+}

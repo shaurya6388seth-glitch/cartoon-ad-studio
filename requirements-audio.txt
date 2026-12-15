@@ -1,0 +1,20 @@
+# Cartoon Ad Studio — Pinned Audio & TTS Dependencies (.venv)
+# Install with:
+#   .venv/bin/pip install --index-url https://download.pytorch.org/whl/cpu torch
+#   .venv/bin/pip install -r requirements-audio.txt
+
+# Synthesis & DSP Engine (procedural music & SFX)
+numpy==2.4.6
+scipy==1.17.1
+
+# Mixing, Slicing & Auto-Ducking (FFmpeg-backed timeline assembly)
+pydub==0.25.1
+
+# Mastering & Studio FX (EQ, compression, limiting, reverb)
+pedalboard==0.9.26
+
+# Fast Offline Narrator TTS (CPU-friendly explainer/draft VO)
+piper-tts==1.9.1
+
+# Natural Commercial Voiceover TTS (82M-param neural VO on CPU PyTorch)
+kokoro==0.9.4

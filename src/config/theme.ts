@@ -1,3 +1,16 @@
+import { loadFont as loadPlusJakarta } from "@remotion/google-fonts/PlusJakartaSans";
+import { loadFont as loadSpaceGrotesk } from "@remotion/google-fonts/SpaceGrotesk";
+
+const jakarta = loadPlusJakarta("normal", {
+  weights: ["500", "600", "700", "800"],
+  subsets: ["latin"],
+});
+
+const grotesk = loadSpaceGrotesk("normal", {
+  weights: ["600", "700"],
+  subsets: ["latin"],
+});
+
 export const SAFE_AREA = {
   landscape: {
     horizontal: 96,
@@ -10,5 +23,5 @@ export const SAFE_AREA = {
   },
 } as const;
 
-export const FONT_FAMILY =
-  "'Nunito', 'Quicksand', 'Segoe UI', system-ui, -apple-system, sans-serif";
+export const FONT_FAMILY = `${jakarta.fontFamily}, system-ui, -apple-system, sans-serif`;
+export const DISPLAY_FONT_FAMILY = `${grotesk.fontFamily}, ${jakarta.fontFamily}, sans-serif`;

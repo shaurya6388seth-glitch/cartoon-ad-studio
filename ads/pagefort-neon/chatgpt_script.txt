@@ -1,0 +1,266 @@
+ChatGPT said:" [active] [level=4] [ref=e155]
+                - generic [ref=e172]:
+                  - region "DIL content" [ref=e174]:
+                    - heading "Pagefort — 30-second commercial ad script" [level=1] [ref=e175]
+                    - paragraph [ref=e176]:
+                      - generic [ref=e177]: "Creative concept:"
+                      - generic [ref=e178]: Your documents. Your privacy. Your control.
+                    - paragraph [ref=e179]:
+                      - generic [ref=e180]: "Format:"
+                      - text: 9:16 vertical | 30 seconds | 3 × 10-second continuous clips
+                      - generic [ref=e181]: "Style:"
+                      - text: Fast-paced, relatable, premium tech commercial with a touch of everyday humour.
+                      - generic [ref=e182]: "Target audience:"
+                      - text: Students, working professionals, tenants, job seekers, freelancers and anyone handling sensitive PDFs.
+                    - paragraph [ref=e183]:
+                      - generic [ref=e184]: "Core hook:"
+                      - text: Stop uploading private documents just to edit a PDF.
+                    - heading "Clip 1 — The everyday PDF headache (0–10 sec)" [level=2] [ref=e186]
+                    - generic [ref=e187]: Hook + Problem
+                    - generic [ref=e190]:
+                      - generic [ref=e192]:
+                        - img "Worried young Indian man working from home on laptop, seriously checking and holding documents and mobile phone" [ref=e193]
+                        - button "Open Worried young Indian man working from home on laptop, seriously checking and holding documents and mobile phone" [ref=e197] [cursor=pointer]
+                        - generic [ref=e198]:
+                          - group
+                      - generic [ref=e200]:
+                        - img "Hyderabad engineer says he’s ‘dead scared’ to take loan amid IT layoffs - India Today" [ref=e201]
+                        - button "Open Hyderabad engineer says he’s ‘dead scared’ to take loan amid IT layoffs - India Today" [ref=e205] [cursor=pointer]
+                        - generic [ref=e206]:
+                          - group
+                      - generic [ref=e208]:
+                        - img "indian woman holding reading document sit at table stock photo" [ref=e209]
+                        - generic [ref=e212] [cursor=pointer]:
+                          - button "Open indian woman holding reading document sit at table stock photo" [ref=e213]
+                          - generic [ref=e214]: "6"
+                        - generic [ref=e222]:
+                          - group
+                    - table [ref=e225]:
+                      - rowgroup [ref=e226]:
+                        - row [ref=e227]:
+                          - columnheader "Time" [ref=e228]:
+                            - paragraph [ref=e229]: Time
+                          - columnheader "Visual direction" [ref=e230]:
+                            - paragraph [ref=e231]: Visual direction
+                          - columnheader "Dialogue / Voiceover" [ref=e232]:
+                            - paragraph [ref=e233]: Dialogue / Voiceover
+                        - row [ref=e234]:
+                          - cell [ref=e235]:
+                            - paragraph [ref=e236]: 0–3s
+                          - cell [ref=e237]:
+                            - paragraph [ref=e238]: "Young Indian professional receives a WhatsApp message: \"Rent agreement sign karke bhej do!\" He opens his laptop."
+                          - cell [ref=e239]:
+                            - paragraph [ref=e240]: "\"Rent agreement edit karna hai?\""
+                        - row [ref=e241]:
+                          - cell [ref=e242]:
+                            - paragraph [ref=e243]: 3–6s
+                          - cell [ref=e244]:
+                            - paragraph [ref=e245]: He opens an online PDF tool. Upload screen appears. He hesitates before uploading a personal document.
+                          - cell [ref=e246]:
+                            - paragraph [ref=e247]: "\"Par apne private documents online upload kyun karein?\""
+                        - row [ref=e248]:
+                          - cell [ref=e249]:
+                            - paragraph [ref=e250]: 6–10s
+                          - cell [ref=e251]:
+                            - paragraph [ref=e252]: Camera pushes into the laptop screen. Upload button freezes. Screen transitions into Pagefort's clean interface.
+                          - cell [ref=e253]:
+                            - paragraph [ref=e254]: "\"Ab PDF ka kaam hoga… bina upload kiye!\""
+                    - paragraph [ref=e255]:
+                      - generic [ref=e256]: "On-screen text:"
+                    - list [ref=e257]:
+                      - listitem [ref=e258]:
+                        - paragraph [ref=e261]:
+                          - text: "0–3s:"
+                          - code [ref=e262]: RENT AGREEMENT. PDF EDIT. AGAIN?
+                      - listitem [ref=e263]:
+                        - paragraph [ref=e266]:
+                          - text: "3–6s:"
+                          - code [ref=e267]: Your documents deserve privacy.
+                      - listitem [ref=e268]:
+                        - paragraph [ref=e271]:
+                          - text: "6–10s:"
+                          - code [ref=e272]: Meet PAGEFORT →
+                    - paragraph [ref=e273]:
+                      - generic [ref=e274]: "Sound design:"
+                      - text: WhatsApp notification → keyboard clicks → subtle suspense beat → satisfying digital transition.
+                    - paragraph [ref=e275]:
+                      - generic [ref=e276]: "Continuity lock:"
+                      - text: At exactly 10 seconds, the camera is moving towards the Pagefort interface. Clip 2 starts with the same camera movement, same screen and same music beat.
+                    - heading "Clip 2 — The privacy game changer (10–20 sec)" [level=2] [ref=e278]
+                    - generic [ref=e279]: Product Reveal + USP
+                    - generic [ref=e282]:
+                      - generic [ref=e284]:
+                        - img "Comprehensive Guide to Free PDF Editing Solutions" [ref=e285]
+                        - button "Open Comprehensive Guide to Free PDF Editing Solutions" [ref=e289] [cursor=pointer]
+                        - generic [ref=e290]:
+                          - group
+                      - generic [ref=e292]:
+                        - 'img "South Indian Name Initials: How to Fill Govt Exam Forms 2026 | TrueJobs" [ref=e293]'
+                        - 'button "Open South Indian Name Initials: How to Fill Govt Exam Forms 2026 | TrueJobs" [ref=e297] [cursor=pointer]'
+                        - generic [ref=e298]:
+                          - group
+                      - generic [ref=e300]:
+                        - img "Edit PDF Online Free — Edit Text & Images Without Losing Formatting" [ref=e301]
+                        - generic [ref=e304] [cursor=pointer]:
+                          - button "Open Edit PDF Online Free — Edit Text & Images Without Losing Formatting" [ref=e305]
+                          - generic [ref=e306]: "8"
+                        - generic [ref=e314]:
+                          - group
+                    - table [ref=e317]:
+                      - rowgroup [ref=e318]:
+                        - row [ref=e319]:
+                          - columnheader "Time" [ref=e320]:
+                            - paragraph [ref=e321]: Time
+                          - columnheader "Visual direction" [ref=e322]:
+                            - paragraph [ref=e323]: Visual direction
+                          - columnheader "Dialogue / Voiceover" [ref=e324]:
+                            - paragraph [ref=e325]: Dialogue / Voiceover
+                        - row [ref=e326]:
+                          - cell [ref=e327]:
+                            - paragraph [ref=e328]: 10–13s
+                          - cell [ref=e329]:
+                            - paragraph [ref=e330]: Continue the exact zoom from Clip 1. Pagefort interface fills the screen. PDF opens directly in browser.
+                          - cell [ref=e331]:
+                            - paragraph [ref=e332]: "\"This is Pagefort. Your complete PDF toolkit, right in your browser.\""
+                        - row [ref=e333]:
+                          - cell [ref=e334]:
+                            - paragraph [ref=e335]: 13–16s
+                          - cell [ref=e336]:
+                            - paragraph [ref=e337]: "Quick visual montage of PDF tools: merge, split, compress, convert, sign. Counter animates to 27."
+                          - cell [ref=e338]:
+                            - paragraph [ref=e339]: "\"27 free PDF tools. Zero bytes uploaded. Processing happens right here, offline in your browser.\""
+                        - row [ref=e340]:
+                          - cell [ref=e341]:
+                            - paragraph [ref=e342]: 16–20s
+                          - cell [ref=e343]:
+                            - paragraph [ref=e344]: Cut to job seeker handling KYC. Aadhaar and PAN appear on screen. User selects KYC Safe-Share. Sensitive fields automatically get redacted.
+                          - cell [ref=e345]:
+                            - paragraph [ref=e346]: "\"And for KYC? Meet Safe-Share. It automatically redacts Aadhaar and PAN details.\""
+                    - paragraph [ref=e347]:
+                      - generic [ref=e348]: "On-screen text:"
+                    - list [ref=e349]:
+                      - listitem [ref=e350]:
+                        - paragraph [ref=e353]:
+                          - code [ref=e354]: 27 FREE PDF TOOLS
+                      - listitem [ref=e355]:
+                        - paragraph [ref=e358]:
+                          - code [ref=e359]: 0 BYTES UPLOADED
+                      - listitem [ref=e360]:
+                        - paragraph [ref=e363]:
+                          - code [ref=e364]: 100% OFFLINE IN YOUR BROWSER
+                      - listitem [ref=e365]:
+                        - paragraph [ref=e368]:
+                          - code [ref=e369]: KYC SAFE-SHARE
+                      - listitem [ref=e370]:
+                        - paragraph [ref=e373]:
+                          - code [ref=e374]: AUTO-REDACT AADHAAR + PAN
+                    - paragraph [ref=e375]:
+                      - generic [ref=e376]: "Sound design:"
+                      - text: Beat picks up. Each tool gets a crisp UI click. Redaction gets a satisfying digital masking sound.
+                    - paragraph [ref=e377]:
+                      - generic [ref=e378]: "Continuity lock:"
+                      - text: At 20 seconds, show the redacted KYC document filling the screen. A hand picks up the phone displaying the document. Clip 3 begins with the same hand movement and same document.
+                    - heading "Clip 3 — The trust payoff + CTA (20–30 sec)" [level=2] [ref=e380]
+                    - generic [ref=e381]: Emotional Payoff + Conversion
+                    - generic [ref=e384]:
+                      - generic [ref=e386]:
+                        - img "Indian young businessman holding document file and using smartphone." [ref=e387]
+                        - button "Open Indian young businessman holding document file and using smartphone." [ref=e391] [cursor=pointer]
+                        - generic [ref=e392]:
+                          - group
+                      - generic [ref=e394]:
+                        - img "Indian man working from home, managing finances in a living room" [ref=e395]
+                        - button "Open Indian man working from home, managing finances in a living room" [ref=e399] [cursor=pointer]
+                        - generic [ref=e400]:
+                          - group
+                      - generic [ref=e402]:
+                        - img "Minimalist workspace with modern technology | Free Photo - rawpixel" [ref=e403]
+                        - generic [ref=e406] [cursor=pointer]:
+                          - button "Open Minimalist workspace with modern technology | Free Photo - rawpixel" [ref=e407]
+                          - generic [ref=e408]: "7"
+                        - generic [ref=e416]:
+                          - group
+                    - table [ref=e419]:
+                      - rowgroup [ref=e420]:
+                        - row [ref=e421]:
+                          - columnheader "Time" [ref=e422]:
+                            - paragraph [ref=e423]: Time
+                          - columnheader "Visual direction" [ref=e424]:
+                            - paragraph [ref=e425]: Visual direction
+                          - columnheader "Dialogue / Voiceover" [ref=e426]:
+                            - paragraph [ref=e427]: Dialogue / Voiceover
+                        - row [ref=e428]:
+                          - cell [ref=e429]:
+                            - paragraph [ref=e430]: 20–23s
+                          - cell [ref=e431]:
+                            - paragraph [ref=e432]: Continue from Clip 2. Phone screen shows the safely redacted document. The user shares the safer copy for KYC.
+                          - cell [ref=e433]:
+                            - paragraph [ref=e434]: "\"Job KYC ho, bank form ho, ya rent agreement…\""
+                        - row [ref=e435]:
+                          - cell [ref=e436]:
+                            - paragraph [ref=e437]: 23–26s
+                          - cell [ref=e438]:
+                            - paragraph [ref=e439]: "Three quick cuts: job seeker submits KYC, bank customer completes paperwork, tenant sends agreement. All look relieved."
+                          - cell [ref=e440]:
+                            - paragraph [ref=e441]: "\"Your documents stay in your control. Not on someone else's server.\""
+                        - row [ref=e442]:
+                          - cell [ref=e443]:
+                            - paragraph [ref=e444]: 26–30s
+                          - cell [ref=e445]:
+                            - paragraph [ref=e446]: "Hero shot: Pagefort logo on laptop, phone beside it. Clean background. URL appears with a bold CTA."
+                          - cell [ref=e447]:
+                            - paragraph [ref=e448]: "\"PDF ka kaam smart banao. Privacy compromise nahi. Try Pagefort. Free mein!\""
+                    - paragraph [ref=e449]:
+                      - generic [ref=e450]: "On-screen text:"
+                    - list [ref=e451]:
+                      - listitem [ref=e452]:
+                        - paragraph [ref=e455]:
+                          - code [ref=e456]: JOB KYC. BANK FORMS. RENT AGREEMENTS.
+                      - listitem [ref=e457]:
+                        - paragraph [ref=e460]:
+                          - code [ref=e461]: YOUR DOCUMENTS. YOUR CONTROL.
+                      - listitem [ref=e462]:
+                        - paragraph [ref=e465]:
+                          - code [ref=e466]: 27 FREE PDF TOOLS
+                      - listitem [ref=e467]:
+                        - paragraph [ref=e470]:
+                          - code [ref=e471]: TRY NOW — FREE
+                      - listitem [ref=e472]:
+                        - paragraph [ref=e475]:
+                          - code [ref=e476]: pagefort.entropystudios.in
+                    - paragraph [ref=e477]:
+                      - generic [ref=e478]: "Sound design:"
+                      - text: Music resolves into a confident brand sting. Final CTA accompanied by a subtle click.
+                    - heading "Seamless clip transition blueprint" [level=2] [ref=e480]
+                    - paragraph [ref=e481]:
+                      - generic [ref=e482]: The three clips should feel like one uninterrupted 30-second film, not three separate ads.
+                    - generic [ref=e483]:
+                      - generic [ref=e484]:
+                        - generic [ref=e485]: 00:10
+                        - paragraph [ref=e486]:
+                          - generic [ref=e487]: Clip 1 → Clip 2
+                      - generic [ref=e489]:
+                        - img "Microsoft Edge wird zum zentralen PDF-Hub in Windows 11" [ref=e490]
+                        - button "Open Microsoft Edge wird zum zentralen PDF-Hub in Windows 11" [ref=e494] [cursor=pointer]
+                        - generic [ref=e495]:
+                          - group
+                      - list [ref=e496]:
+                        - listitem [ref=e497]:
+                          - paragraph [ref=e500]: End Clip 1 with a camera push-in towards the laptop.
+                        - listitem [ref=e501]:
+                          - paragraph [ref=e504]: Start Clip 2 with the exact same frame, zoom and motion.
+                        - listitem [ref=e505]:
+                          - generic [ref=e507]:
+                            - paragraph [ref=e508]: Audio, background ambience and music must continue without restarting.
+                            - generic [ref=e510]:
+                              - generic [ref=e511]: 00:20
+                              - paragraph [ref=e512]:
+                                - generic [ref=e513]: Clip 2 → Clip 3
+                            - generic [ref=e515]:
+                              - img "Don't Confide? The App White House Leakers Love Could Have Exposed All Users" [ref=e516]
+                              - button "Open Don't Confide? The App White House Leakers Love Could Have Exposed All Users" [ref=e520] [cursor=pointer]
+                              - generic [ref=e521]:
+                                - group
+                        - listitem [ref=e522]:
+                          - paragraph [ref=e525]: End Clip 2 with the redacted KYC document on the phone.
+                        - listitem 

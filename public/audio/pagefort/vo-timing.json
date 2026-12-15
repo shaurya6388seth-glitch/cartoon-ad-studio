@@ -1,0 +1,32 @@
+[
+  {
+    "sceneId": "hook",
+    "startFrame": 0,
+    "file": "audio/pagefort/vo-hook.wav",
+    "durationSeconds": 5.07
+  },
+  {
+    "sceneId": "drop-file",
+    "startFrame": 135,
+    "file": "audio/pagefort/vo-drop-file.wav",
+    "durationSeconds": 5.07
+  },
+  {
+    "sceneId": "processing",
+    "startFrame": 285,
+    "file": "audio/pagefort/vo-processing.wav",
+    "durationSeconds": 5.745
+  },
+  {
+    "sceneId": "ready",
+    "startFrame": 435,
+    "file": "audio/pagefort/vo-ready.wav",
+    "durationSeconds": 4.895
+  },
+  {
+    "sceneId": "cta",
+    "startFrame": 600,
+    "file": "audio/pagefort/vo-cta.wav",
+    "durationSeconds": 3.575
+  }
+]

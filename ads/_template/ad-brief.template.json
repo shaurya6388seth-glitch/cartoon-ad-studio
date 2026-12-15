@@ -15,7 +15,8 @@
   "fps": 30,
   "bpm": 120,
   "aspectRatio": "16:9",
-  "visualStyle": "2.5D layered vector cartoon with parallax depth",
+  "adType": "product-promo",
+  "visualStyle": "Choose style: cartoon-2.5d | product-promo | story-narrative | saas-explainer | kinetic-short | ai-video",
   "showCaptions": true,
   "palette": {
     "skyTop": "#38BDF8",
